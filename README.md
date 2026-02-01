@@ -10,6 +10,7 @@ Details:
 4. Unsafe blocks - The ESP-NOW FFI calls require unsafe since they're direct bindings to C functions
 
 To build and flash:
-cd PROJECT_HOME/embedded/esp32/esp_now_transmitter
-cargo build --release
-espflash flash target/riscv32imc-esp-espidf/release/esp_now_transmitter
+
+- cd PROJECT_HOME/embedded/esp32/esp_now_transmitter
+- cargo build --release
+- espflash flash target/riscv32imc-esp-espidf/release/esp_now_transmitter
