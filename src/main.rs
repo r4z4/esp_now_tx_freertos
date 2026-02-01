@@ -29,6 +29,8 @@ struct HubData {
     measurement: i32,
 }
 
+// FreeRTOS Implemenation
+
 /// Simple pseudo-random number generator (Linear Congruential Generator)
 /// Since we don't have access to `rand` crate easily, we use a simple LCG
 struct SimpleRng {
